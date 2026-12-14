@@ -1,0 +1,9 @@
+mode,provider,latency_ms,status
+mock,gemini,0.02,ok
+mock,gemini,0.0,rejected
+mock,gemini,0.0,rejected
+mock,openai,0.01,ok
+mock,gemini,0.03,ok
+mock,openai,0.03,ok
+mock,gemini,0.04,ok
+mock,openai,0.03,ok

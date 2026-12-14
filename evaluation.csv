@@ -1,0 +1,9 @@
+test,expected,actual,result
+T01,Unknown provider and blank or oversized prompts are rejected,"unknown/blank/2001/2000 chars -> ['rejected', 'rejected', 'rejected', 'ok']",PASS
+T02,Two histories stay isolated and capped at five turns,"A=5 turns, B=1 turn, oldest in A='apple 2', isolated=True",PASS
+T03,Simulated failure is visible; no credentials in source,"status=temporary_failure, stored=0, key-pattern hits=[]",PASS
+T04,"Valid, empty and exception responses are handled","valid/empty/exception -> ['ok', 'empty_response', 'failure']",PASS
+T05,Three chunks combine; interruption is reported,"full=('ok', 'Streaming works fine.'), interrupted=('interrupted', 'Streaming works ')",PASS
+T06,Only the known tool call is accepted,"valid={'ok': True, 'result': 3}, unknown={'ok': False, 'error': 'unknown tool'}",PASS
+T07,"401, 429 and 503 are classified","401/429/503 -> ['correct_configuration', 'retry', 'temporary_failure']",PASS
+T08,Missing credentials give a clear local error,"Missing environment variable(s): OPENAI_API_KEY, OPENAI_MODEL",PASS

@@ -1,0 +1,11 @@
+Provider ('openai', 'gemini'): Unknown provider 'llama'. Choose from: openai, gemini
+Provider ('openai', 'gemini'): Mode: mock. Commands: /provider NAME, /new, /stream (mock demo), /exit
+You: [ok] [mock gemini] You said: What is a binary tree?
+  0.02 ms | estimate (EXAMPLE prices): {'input_tokens': 5, 'output_tokens': 11, 'example_cost_usd': 2.7e-05}
+You: [rejected] Prompt is empty.
+You: [rejected] Prompt is too long (maximum 2000 characters).
+You: Provider: openai
+You: [ok] [mock openai] You said: Give me a study tip
+  0.01 ms | estimate (EXAMPLE prices): {'input_tokens': 22, 'output_tokens': 10, 'example_cost_usd': 4.2e-05}
+You: [ok] Streaming works fine.
+You: Goodbye.
